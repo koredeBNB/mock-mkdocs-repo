@@ -12,21 +12,19 @@ from mock_bsc_app.block_sync import get_block_sync_status
 status = get_block_sync_status("bnb-smart-chain")
 ```
 
-The function returns a dictionary with these fields:
+The fields relevant to this update are:
 
 - `network`: the network identifier passed by the caller.
-- `latest_block`: the latest known block number.
 - `sync_lag_blocks`: the number of blocks the node is behind the chain tip.
 - `is_syncing`: whether the node is currently syncing.
 - `sync_mode`: the sync mode in use. Full nodes download and verify the complete chain history; the current demo value is `full`.
 - `checkpoint_verification`: whether checkpoints are verified before their state is trusted.
 
-Example response:
+Relevant response fields:
 
 ```json
 {
   "network": "bnb-smart-chain",
-  "latest_block": 39124800,
   "sync_lag_blocks": 80,
   "is_syncing": false,
   "sync_mode": "full",
