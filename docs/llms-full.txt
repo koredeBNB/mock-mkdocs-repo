@@ -15,8 +15,7 @@ Mock home page.
 ## Validators
 > Source: https://docs.bnbchain.org/validators/
 
-## Validators
-> Source: https://docs.bnbchain.org/validators/
+# Validators
 
 The mock BSC app exposes a small validator status API.
 
