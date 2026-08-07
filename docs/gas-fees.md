@@ -18,7 +18,7 @@ The function returns a dictionary with these fields:
 - `base_fee_gwei`: the base fee in gwei.
 - `priority_fee_gwei`: the priority fee in gwei.
 - `estimated_total_fee_gwei`: the estimated total fee in gwei.
-- `blob_base_fee_gwei`: the per-blob base fee in gwei.
+- `blob_base_fee_gwei`: the base fee for blob data in gwei.
 - `max_fee_per_gas_gwei`: the maximum fee per gas in gwei.
 - `congestion_level`: the current network congestion level.
 - `sample_block`: a sample block number.
@@ -51,9 +51,9 @@ estimate = estimate_blob_fee(4, "bnb-smart-chain")
 The function returns a dictionary with these fields:
 
 - `network`: the network identifier passed by the caller.
-- `blob_count`: the number of blobs included in the estimate.
-- `blob_base_fee_gwei`: the per-blob base fee in gwei.
-- `estimated_blob_fee_gwei`: the estimated total blob fee in gwei.
+- `blob_count`: the number of blobs.
+- `blob_base_fee_gwei`: the base fee per blob in gwei.
+- `estimated_blob_fee_gwei`: the estimated total fee in gwei.
 - `sample_block`: a sample block number.
 
 Example response:
@@ -68,7 +68,7 @@ Example response:
 }
 ```
 
-Note: `blob_count` must be a positive integer; a `ValueError` is raised otherwise.
+Note: `blob_count` must be at least 1; otherwise a `ValueError` is raised.
 
 ## Try it: interactive playground
 
