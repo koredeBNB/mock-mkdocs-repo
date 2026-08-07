@@ -1,0 +1,27 @@
+# Mock MkDocs Documentation — Full Content
+
+> Generated for LLMS dry-run.
+> Source repo: https://github.com/koredeBNB/mock-mkdocs-repo
+
+---
+
+## Home
+> Source: https://docs.bnbchain.org/
+
+# Home
+
+Mock home page.
+
+## Validators
+> Source: https://docs.bnbchain.org/validators/
+
+# Validators
+
+Mock validators page.
+
+## Gas Fees
+> Source: https://docs.bnbchain.org/gas-fees/
+
+# Gas Fees
+
+Mock gas fees page.
