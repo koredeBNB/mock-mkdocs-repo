@@ -15,10 +15,6 @@ Mock home page.
 ## Validators
 > Source: https://docs.bnbchain.org/validators/
 
-## Validators
-
-> Source: https://docs.bnbchain.org/validators/
-
 # Validators
 
 The mock BSC app exposes a small validator status API.
@@ -27,11 +23,11 @@ The mock BSC app exposes a small validator status API.
 
 Use `get_validator_status` to read a validator status payload.
 
-```python
+python
 from mock_bsc_app.validators import get_validator_status
 
 status = get_validator_status("validator-1")
-```
+
 
 The function returns a dictionary with these fields:
 
@@ -47,7 +43,7 @@ The function returns a dictionary with these fields:
 
 Example response:
 
-```json
+
 {
   "validator_id": "validator-1",
   "status": "active",
@@ -59,7 +55,7 @@ Example response:
   "slashable": false,
   "reward_rate": 0.12
 }
-```
+
 
 ## Try it: interactive playground
 
