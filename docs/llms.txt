@@ -6,4 +6,4 @@
 
 - [Home](https://docs.bnbchain.org/): Mock docs home.
 - [Validators](https://docs.bnbchain.org/validators/): Validator docs.
-- [Gas Fees](https://docs.bnbchain.org/gas-fees/): Gas fee docs.
+- [Gas Fees](https://docs.bnbchain.org/gas-fees/): Gas fee status and blob fee estimation APIs.
