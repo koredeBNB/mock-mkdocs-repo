@@ -18,6 +18,8 @@ The function returns a dictionary with these fields:
 - `base_fee_gwei`: the base fee in gwei.
 - `priority_fee_gwei`: the priority fee in gwei.
 - `estimated_total_fee_gwei`: the estimated total fee in gwei.
+- `blob_base_fee_gwei`: the base fee for blob data in gwei.
+- `max_fee_per_gas_gwei`: the maximum fee per gas in gwei.
 - `congestion_level`: the current network congestion level.
 - `sample_block`: a sample block number.
 
@@ -29,10 +31,44 @@ Example response:
   "base_fee_gwei": 3.2,
   "priority_fee_gwei": 0.8,
   "estimated_total_fee_gwei": 4.0,
+  "blob_base_fee_gwei": 0.25,
+  "max_fee_per_gas_gwei": 8.0,
   "congestion_level": "low",
   "sample_block": 39124801
 }
 ```
+
+## `estimate_blob_fee`
+
+Use `estimate_blob_fee` to estimate the total blob data-availability fee for a batch of blobs.
+
+```python
+from mock_bsc_app.gas_fees import estimate_blob_fee
+
+estimate = estimate_blob_fee(4, "bnb-smart-chain")
+```
+
+The function returns a dictionary with these fields:
+
+- `network`: the network identifier passed by the caller.
+- `blob_count`: the number of blobs.
+- `blob_base_fee_gwei`: the base fee per blob in gwei.
+- `estimated_blob_fee_gwei`: the estimated total fee in gwei.
+- `sample_block`: a sample block number.
+
+Example response:
+
+```json
+{
+  "network": "bnb-smart-chain",
+  "blob_count": 4,
+  "blob_base_fee_gwei": 0.25,
+  "estimated_blob_fee_gwei": 1.0,
+  "sample_block": 39126000
+}
+```
+
+Note: `blob_count` must be at least 1; otherwise a `ValueError` is raised.
 
 ## Try it: interactive playground
 
