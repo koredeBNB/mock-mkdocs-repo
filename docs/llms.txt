@@ -5,5 +5,5 @@
 ## Docs
 
 - [Home](https://docs.bnbchain.org/): Mock docs home.
-- [Validators](https://docs.bnbchain.org/validators/): Mock validator status API with fields like commission rate, voting power, delegator count, uptime, jailed/slashable status, reward rate, and a dry-run marker for automation testing.
+- [Validators](https://docs.bnbchain.org/validators/): Mock validator status API with fields, example response, interactive playground, documentation update test, and dry-run status field.
 - [Gas Fees](https://docs.bnbchain.org/gas-fees/): Gas fee docs.
