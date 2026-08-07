@@ -61,3 +61,7 @@ Run the API and inspect the response without leaving the docs.
 ## Documentation Update Test
 
 For the end-to-end demo, change the source API in `mock-bsc-app`, merge the change into `main`, and confirm the GitHub App opens a pull request against this documentation repo.
+
+## LLMS dry-run marker
+
+Validators now expose a dry-run status field for automation testing.
