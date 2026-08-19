@@ -19,6 +19,7 @@ The function returns a dictionary with these fields:
 - `peer_count`: the number of peers currently connected to the node.
 - `rpc_latency_ms`: the RPC latency in milliseconds.
 - `latest_block`: the latest block number seen by the node.
+- `finalized_block`: the latest finalized block number seen by the node.
 
 Example response:
 
@@ -28,7 +29,8 @@ Example response:
   "status": "healthy",
   "peer_count": 64,
   "rpc_latency_ms": 42,
-  "latest_block": 39126100
+  "latest_block": 39126100,
+  "finalized_block": 39126096
 }
 ```
 
